@@ -3,8 +3,8 @@ provider "aws" {
 }
 
 resource "aws_instance" "demo" {
-  ami           = " ami-0b2ab3a97a77bd35e"
-  instance_type = "t3.micro"
+  ami           = "ami-042b4708b1d05f512"
+  instance_type = "t2.micro"
 
   tags = {
     Name = "JenkinsTerraform"
